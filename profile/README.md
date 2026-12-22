@@ -1,45 +1,44 @@
-## Ahoy 🚢 
-<a href="https://www.linkedin.com/company/49172104/">
-  <img align="left" alt="Linkedin" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />
-</a>
-<a href="https://twitter.com/elipZiscom">
-  <img align="left" alt="Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />
-</a>
+<a href="https://elipzis.com/"><img src="https://raw.githubusercontent.com/elipZis/.github/main/profile/img/banner.png" alt="elipZis: Software to the point." width="100%"></a>
 
-👋 We are [elipZis](https://elipZis.com) - More Solutions & Less Buzzwords - What you need is what you get! Software to the point...
+## Ahoy 🚢
 
-### Digitalization Natives with Nordic calm ❄
-[elipZis](https://elipZis.com) is a Software developing digitalization Studio located in the hanseatic city of Bremen which creates solutions without the buzzwords.
+We are [elipZis](https://elipzis.com/), Keyboard Kowboys ⌨️ and a software studio in Bremen, Germany. We build web platforms, apps, games and AI integrations, and help teams plan, set up and run them. Our clients range from global brands like tonies and Ubisoft to regional organisations and startups.
 
-⌨️ We are Keyboard Coybows! We empower people & businesses to improve their daily (work) life by supporting and optimizing processes, interfaces and systems.
+**[Start a project](https://elipzis.com/#contact)** · [See our work](https://elipzis.com/work/) · [Play our games](https://pix.elipzis.com/) · [Join us](https://join.com/companies/elipzisgmbh)
 
-*************
+## What we do
 
-### We 💜 Tech
-We are technology agnostic and believe in **using the most fitting tools** for a solution is more appropriate than the "one fits all" approach. 
-But some often used technologies are:
+| Service | Tools |
+|---|---|
+| **Software development** | Laravel, PHP, Go, TypeScript, Vue, Svelte, Flutter |
+| **Games and real-time** | Unity, C#, Zig, Roblox Luau, Go, WebSockets |
+| **Cloud, data and DevOps** | AWS, Azure, Microsoft Fabric, Google Cloud, Pulumi, Docker, GitHub Actions |
+| **AI integration and consulting** | Claude, OpenAI, MCP, RAG, Claude Code, Codex |
+| **Project management and interim CTO** | Product ownership, Scrum, Kanban, tech due diligence |
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/nea/nea/master/svg/dev/misc/web.svg" alt="Web" style="vertical-align:top margin:6px 4px">
-  <img src="https://raw.githubusercontent.com/nea/nea/master/svg/dev/misc/desktop.svg" alt="Desktop" style="vertical-align:top margin:6px 4px">
-  <img src="https://raw.githubusercontent.com/nea/nea/master/svg/dev/misc/cloud.svg" alt="Cloud" style="vertical-align:top margin:6px 4px">
-  <img src="https://raw.githubusercontent.com/nea/nea/master/svg/dev/misc/mobile.svg" alt="Mobile Platforms" style="vertical-align:top margin:6px 4px">
-</p>
+No buzzword bingo: we pick the stack that fits your problem and your team, and say why.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/nea/nea/master/svg/dev/languages/go.svg" alt="Golang" style="vertical-align:top margin:6px 4px">
-  <img src="https://raw.githubusercontent.com/nea/nea/master/svg/dev/languages/php.svg" alt="PHP" style="vertical-align:top margin:6px 4px">
-  <img src="https://raw.githubusercontent.com/nea/nea/master/svg/dev/languages/typescript.svg" alt="TypeScript" style="vertical-align:top margin:6px 4px">  
-  <img src="https://raw.githubusercontent.com/nea/nea/master/svg/dev/languages/js.svg" alt="JavaScript" style="vertical-align:top margin:6px 4px">
-  <img src="https://raw.githubusercontent.com/nea/nea/master/svg/dev/languages/java.svg" alt="Java" style="vertical-align:top margin:6px 4px">  
-  <img src="https://raw.githubusercontent.com/nea/nea/master/svg/dev/languages/csharp_dotnet.svg" alt="CSharp/.net" style="vertical-align:top margin:6px 4px">
-</p>
+## Open source
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/nea/nea/master/svg/dev/frameworks/laravel.svg" alt="Laravel" style="max-width: 147px vertical-align:top margin:6px 4px" width="147px">
-  <img src="https://raw.githubusercontent.com/nea/nea/master/svg/dev/frameworks/symfony.svg" alt="Symfony" style="vertical-align:top margin:6px 4px">
-  <img src="https://raw.githubusercontent.com/nea/nea/master/svg/dev/frameworks/echo.svg" alt="Echo" style="vertical-align:top margin:6px 4px">
-  <img src="https://raw.githubusercontent.com/nea/nea/master/svg/dev/frameworks/flutter.svg" alt="Flutter" style="vertical-align:top margin:6px 4px">
-  <img src="https://raw.githubusercontent.com/nea/nea/master/svg/dev/frameworks/vue.svg" alt="VueJS" style="vertical-align:top margin:6px 4px">
-  <img src="https://raw.githubusercontent.com/nea/nea/master/svg/dev/frameworks/svelte.svg" alt="Svelte" style="vertical-align:top margin:6px 4px">
-</p>
+- [**laravel-cacheable-model**](https://github.com/elipZis/laravel-cacheable-model): caches Laravel Eloquent models by query, automatically. Over 70,000 installs.
+- [**laravel-simple-setting**](https://github.com/elipZis/laravel-simple-setting): typed key/value settings for Laravel with JSON export, plus a [Nova resource](https://github.com/elipZis/laravel-nova-simple-setting).
+- [**laravel-pastable-model**](https://github.com/elipZis/laravel-pastable-model): cut or copy Eloquent model data into another table.
+- [**ecs**](https://github.com/elipZis/ecs): a small, type-based entity component system for Go.
+
+## Games
+
+<a href="https://pix.elipzis.com/"><img src="https://raw.githubusercontent.com/elipZis/.github/main/profile/img/banner-pix.png" alt="piXelipZis: Games, pixel by pixel." width="100%"></a>
+
+- **Roblox:** [Scrapfall: Survivor](https://www.roblox.com/games/128932901627006/Scrapfall-Survivor), [Blockbuster Brawl](https://www.roblox.com/games/126201989005148/Blockbuster-Brawl)
+- **Browser:** [NOVEM](https://pixelipzis.itch.io/novem), [0x6](https://pixelipzis.itch.io/0x6) (🏆 2nd place, [raylib 6x gamejam](https://itch.io/jam/raylib-6x-gamejam)), [Domineos](https://pixelipzis.itch.io/domineos), [Reels of Power](https://play.unity.com/en/games/274e3be3-3524-4e21-b56f-7916a4242e78/reels-of-power)
+- **Coming soon:** [VIG](https://pix.elipzis.com/), a top-down crime roguelite on elipZig, our own game engine written in Zig
+
+## Apps and podcast
+
+- 📱 [**Garder**](https://play.google.com/store/apps/details?id=com.elipzis.mise): meal and pantry planner. Know what you have, plan what you eat, buy only what you need.
+- 📱 [**Story Stitcher**](https://play.google.com/store/apps/details?id=com.elipzis.wordweaver): write stories together, word by word or sentence by sentence.
+- 🎙️ [**#codebarn**](https://www.spreaker.com/show/codebarn): digitalisation from dev to ops, with Torben Ludwig. In German.
+
+---
+
+[elipzis.com](https://elipzis.com/) · [pix.elipzis.com](https://pix.elipzis.com/) · [LinkedIn](https://www.linkedin.com/company/elipzis/) · [contact@elipzis.com](mailto:contact@elipzis.com)
